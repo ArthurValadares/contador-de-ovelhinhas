@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "ESNext", "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM"], "types": ["vite/client", "node"],
+    "strict": true, "noUncheckedIndexedAccess": true, "exactOptionalPropertyTypes": true,
+    "noUnusedLocals": true, "noUnusedParameters": true, "noImplicitReturns": true,
+    "allowImportingTsExtensions": true, "erasableSyntaxOnly": true, "noEmit": true
+  },
+  "include": ["src", "test", "*.config.ts"]
+}

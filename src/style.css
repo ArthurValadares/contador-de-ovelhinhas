@@ -1,0 +1,20 @@
+:root { --pico-background-color: #17060f; --hot: #ff3d8b; }
+body { background-image: radial-gradient(circle at 50% -10%, #5c0f36, transparent 60%); }
+h1 { text-align: center; text-shadow: 0 0 18px var(--hot); }
+#counters { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; }
+#counters article { text-align: center; margin: 0; border: 1px solid #ff3d8b55; box-shadow: 0 0 24px #ff3d8b22; }
+.counter { display: flex; justify-content: center; gap: .25rem; margin: .75rem 0; }
+.flap { --h: 4rem; position: relative; width: 2.6rem; height: var(--h); perspective: 12rem; font: 2.8rem ui-monospace, monospace; }
+.half { position: absolute; left: 0; right: 0; height: 50%; overflow: hidden; background: #2b0a1c; color: #ffd6e7; backface-visibility: hidden; }
+.half b { display: block; height: var(--h); line-height: var(--h); }
+.top { top: 0; border-radius: .4rem .4rem 0 0; border-bottom: 1px solid #000; transform-origin: bottom; }
+.bottom { bottom: 0; border-radius: 0 0 .4rem .4rem; transform-origin: top; }
+.bottom b { transform: translateY(-50%); }
+.leaf { visibility: hidden; }
+.scroll { overflow-x: auto; margin: 2rem 0 .5rem; }
+#heatmap { display: grid; grid-template-columns: repeat(53, 11px); grid-template-rows: 1.2rem repeat(7, 11px); gap: 3px; width: max-content; }
+.month { grid-row: 1; font: .7rem sans-serif; width: 0; white-space: nowrap; }
+.cell { display: inline-block; width: 11px; height: 11px; border-radius: 2px; }
+.l0 { background: #2b1822; } .l1 { background: #6b1840; } .l2 { background: #a8205f; }
+.l3 { background: #e0307a; } .l4 { background: #ff8fc0; }
+.key { display: flex; gap: 3px; justify-content: end; align-items: center; }
