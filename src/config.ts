@@ -2,8 +2,8 @@ import type { ModelConfig } from "./stochastic.ts";
 
 /** Quem está sendo contado. Edite aqui. */
 export const PROFILE = {
-  handle: "@fulano",
-  url: "https://instagram.com/fulano",
+  handle: "@carlosvts_",
+  url: "https://www.instagram.com/carlosvts_/#",
 } as const;
 
 /** Um passo = 1 hora. Mudar qualquer valor reescreve todo o histórico. */
